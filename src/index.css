@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: hsl(222, 47%, 11%);
+  --text: hsl(210, 40%, 98%);
+  --error: hsl(0, 72%, 51%);
+  --accent: hsl(142, 71%, 45%);
+  --border: hsl(217, 33%, 25%);
+  --primary: hsl(210, 95%, 48%);
+  --success: hsl(142, 71%, 45%);
+  --surface: hsl(217, 33%, 17%);
+  --warning: hsl(38, 92%, 50%);
+  --text-muted: hsl(215, 20%, 65%);
+  --accent-hover: hsl(142, 71%, 38%);
+  --primary-hover: hsl(210, 95%, 42%);
+  --surface-hover: hsl(217, 33%, 22%);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.transition-all {
+  transition: all 250ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fade-in {
+  animation: fadeIn 250ms ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.slide-in {
+  animation: slideIn 400ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
